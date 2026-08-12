@@ -29,20 +29,20 @@ export default function Certifications() {
 
         <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2">
           {certs.map((c, i) => (
-            <a href=""><motion.div
-              key={c.title}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: i * 0.1 }}
-            >
-              <StickerCard rotate={c.rot} tapeColor={c.tape}>
-                <p className="eyebrow text-inkfade">{c.date}</p>
-                <h3 className="mt-2 font-display text-lg italic text-ink">
-                  {c.title}
-                </h3>
-              </StickerCard>
-            </motion.div>
+            <a key={c.title} href="">
+              <motion.div
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: i * 0.1 }}
+              >
+                <StickerCard rotate={c.rot} tapeColor={c.tape}>
+                  <p className="eyebrow text-inkfade">{c.date}</p>
+                  <h3 className="mt-2 font-display text-lg italic text-ink">
+                    {c.title}
+                  </h3>
+                </StickerCard>
+              </motion.div>
             </a>
           ))}
         </div>
